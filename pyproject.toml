@@ -1,0 +1,37 @@
+[project]
+name = "dineiq"
+version = "1.0.0"
+description = "DineIQ — Restaurant Growth Intelligence Platform (Unified Mentor Internship Project)"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+extend-exclude = [
+    "artifacts",
+    "data",
+    "docs",
+    "notebooks",
+    "reports",
+    "logs",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = [
+    "E501",  # Allow readable HTML/SQL/prose strings beyond 120 chars where wrapping hurts clarity
+]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["E402"]
+"tests/*" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

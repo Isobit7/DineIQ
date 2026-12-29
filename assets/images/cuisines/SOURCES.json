@@ -1,0 +1,261 @@
+{
+  "_note": "Illustrative cuisine photography for UI thumbnails only (not verified photos of actual SkyCity Auckland restaurants).",
+  "cuisines": {
+    "burgers": [
+      {
+        "file": "burgers/burgers_01.webp",
+        "title": "Gourmet Cheeseburger (Generated Studio Plate)",
+        "source": "Local Nano Banana generated illustration",
+        "license": "Generated project asset"
+      },
+      {
+        "file": "burgers/burgers_02.webp",
+        "title": "kofta burgers",
+        "source": "https://www.themealdb.com/images/media/meals/lgmnff1763789847.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "burgers/burgers_03.webp",
+        "title": "Aussie Burgers",
+        "source": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "burgers/burgers_04.webp",
+        "title": "Lamb Tzatziki Burgers",
+        "source": "https://www.themealdb.com/images/media/meals/k420tj1585565244.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "burgers/burgers_05.webp",
+        "title": "15-minute chicken & halloumi burgers",
+        "source": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "pizza": [
+      {
+        "file": "pizza/pizza_01.webp",
+        "title": "Wood-Fired Margherita Pizza (Generated Studio Plate)",
+        "source": "Local Nano Banana generated illustration",
+        "license": "Generated project asset"
+      },
+      {
+        "file": "pizza/pizza_02.webp",
+        "title": "Matambre a la Pizza",
+        "source": "https://www.themealdb.com/images/media/meals/wf49qs1763075222.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "pizza/pizza_03.webp",
+        "title": "Pizza Express Margherita",
+        "source": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "pizza/pizza_04.webp",
+        "title": "Griddled flatbreads",
+        "source": "https://www.themealdb.com/images/media/meals/8825lo1763815264.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "pizza/pizza_05.webp",
+        "title": "Phaphatha Flatbreads",
+        "source": "https://www.themealdb.com/images/media/meals/um1phx1782504510.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "chinese": [
+      {
+        "file": "chinese/chinese_01.webp",
+        "title": "Beef Chow Mein Noodle Bowl (Generated Studio Plate)",
+        "source": "Local Nano Banana generated illustration",
+        "license": "Generated project asset"
+      },
+      {
+        "file": "chinese/chinese_02.webp",
+        "title": "Beef and Broccoli Stir-Fry",
+        "source": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chinese/chinese_03.webp",
+        "title": "Beef Lo Mein",
+        "source": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chinese/chinese_04.webp",
+        "title": "Chicken Congee",
+        "source": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chinese/chinese_05.webp",
+        "title": "Chicken Fried Rice",
+        "source": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "indian": [
+      {
+        "file": "indian/indian_01.webp",
+        "title": "Lamb Biryani",
+        "source": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "indian/indian_02.webp",
+        "title": "Tandoori chicken",
+        "source": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "indian/indian_03.webp",
+        "title": "Tendir Choreyi (Tandoori Bread)",
+        "source": "https://www.themealdb.com/images/media/meals/5mfmh01780158856.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "indian/indian_04.webp",
+        "title": "Matar Paneer",
+        "source": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "indian/indian_05.webp",
+        "title": "Dal fry",
+        "source": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "japanese": [
+      {
+        "file": "japanese/japanese_01.webp",
+        "title": "Chicken Karaage",
+        "source": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "japanese/japanese_02.webp",
+        "title": "Honey Teriyaki Salmon",
+        "source": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "japanese/japanese_03.webp",
+        "title": "Japanese gohan rice",
+        "source": "https://www.themealdb.com/images/media/meals/kw92t41604181871.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "japanese/japanese_04.webp",
+        "title": "Japanese Katsudon",
+        "source": "https://www.themealdb.com/images/media/meals/d8f6qx1604182128.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "japanese/japanese_05.webp",
+        "title": "Katsu Chicken curry",
+        "source": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "thai": [
+      {
+        "file": "thai/thai_01.webp",
+        "title": "Drunken noodles (pad kee mao)",
+        "source": "https://www.themealdb.com/images/media/meals/2wx8cm1763373419.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "thai/thai_02.webp",
+        "title": "Lemongrass beef stew with noodles",
+        "source": "https://www.themealdb.com/images/media/meals/ntafxw1763586291.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "thai/thai_03.webp",
+        "title": "Massaman Beef curry",
+        "source": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "thai/thai_04.webp",
+        "title": "Pad See Ew",
+        "source": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "thai/thai_05.webp",
+        "title": "Pad Thai",
+        "source": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "chicken_dishes": [
+      {
+        "file": "chicken_dishes/chicken_dishes_02.webp",
+        "title": "Ayam Percik",
+        "source": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chicken_dishes/chicken_dishes_03.webp",
+        "title": "Belgian Waterzooi Chicken",
+        "source": "https://www.themealdb.com/images/media/meals/nmxec11782498644.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chicken_dishes/chicken_dishes_04.webp",
+        "title": "Bengali Chicken Curry with Potatoes",
+        "source": "https://www.themealdb.com/images/media/meals/9ya6o71780262651.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chicken_dishes/chicken_dishes_05.webp",
+        "title": "Brown Stew Chicken",
+        "source": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "chicken_dishes/chicken_dishes_05.webp",
+        "title": "Poulet Roti a l'Algerienne (Algerian Roast Chicken)",
+        "source": "https://www.themealdb.com/images/media/meals/nlxald1764112200.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ],
+    "kebabs_mediterranean": [
+      {
+        "file": "kebabs_mediterranean/kebabs_mediterranean_01.webp",
+        "title": "Adana kebab",
+        "source": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "kebabs_mediterranean/kebabs_mediterranean_03.webp",
+        "title": "Aubergine & hummus grills",
+        "source": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "kebabs_mediterranean/kebabs_mediterranean_04.webp",
+        "title": "Aubergine couscous salad",
+        "source": "https://www.themealdb.com/images/media/meals/02s6gc1763799560.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "kebabs_mediterranean/kebabs_mediterranean_04.webp",
+        "title": "Red curry chicken kebabs",
+        "source": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg",
+        "license": "TheMealDB public open recipe photography"
+      },
+      {
+        "file": "kebabs_mediterranean/kebabs_mediterranean_05.webp",
+        "title": "Shawarma",
+        "source": "https://www.themealdb.com/images/media/meals/kcv6hj1598733479.jpg",
+        "license": "TheMealDB public open recipe photography"
+      }
+    ]
+  }
+}

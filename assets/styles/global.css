@@ -1,0 +1,184 @@
+/* DineIQ Global Design System — Typography, canvas, page headers, buttons, focus, footer */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, .stApp, [class*="css"] {
+  font-family: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  color: var(--dq-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.stApp {
+  background-color: var(--dq-canvas) !important;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  color: var(--dq-text) !important;
+  letter-spacing: -0.025em;
+}
+
+/* Hide Streamlit top deploy toolbar & footer, keep sidebar toggle accessible */
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+[data-testid="stToolbarActions"],
+[data-testid="stAppDeployButton"],
+.stAppDeployButton,
+[data-testid="stStatusWidget"] { display: none !important; }
+[data-testid="stHeader"] {
+  background: transparent !important;
+  height: 2.5rem !important;
+  pointer-events: none;
+}
+[data-testid="stHeader"] button {
+  pointer-events: auto;
+}
+[data-testid="collapsedControl"],
+[data-testid="stSidebarCollapsedControl"] button {
+  background: #FFFFFF !important;
+  border: 1px solid #DFE1E5 !important;
+  border-radius: 10px !important;
+  color: #151518 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Main container padding & max width */
+.main .block-container,
+[data-testid="stMainBlockContainer"] {
+  max-width: 1280px !important;
+  padding-top: 1.35rem !important;
+  padding-bottom: 2.2rem !important;
+  padding-left: clamp(1rem, 2.4vw, 2.1rem) !important;
+  padding-right: clamp(1rem, 2.4vw, 2.1rem) !important;
+}
+
+/* Page header */
+.dq-page-title {
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 700;
+  color: #151518;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  margin: 0;
+}
+
+.dq-page-sub {
+  font-size: 15.5px;
+  color: #55565C;
+  font-weight: 400;
+  margin: 0.25rem 0 0.6rem 0;
+  line-height: 1.4;
+}
+
+/* White outlined Export CSV button */
+.st-key-ov_top_export_csv button {
+  background: #FFFFFF !important;
+  color: #151518 !important;
+  border: 1.5px solid #2A2A30 !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  font-size: 14.5px !important;
+  padding: 0.52rem 1.05rem 0.52rem 2.35rem !important;
+  position: relative !important;
+  box-shadow: none !important;
+  min-height: 42px !important;
+}
+.st-key-ov_top_export_csv button::before {
+  content: "";
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  background: var(--dq-ico-download) no-repeat center / 17px 17px;
+}
+.st-key-ov_top_export_csv button:hover {
+  background: #F4F5F7 !important;
+  border-color: #151518 !important;
+}
+
+/* Standard primary & secondary buttons on main canvas */
+.main .stButton > button,
+.main .stDownloadButton > button,
+[data-testid="stMain"] .stButton > button,
+[data-testid="stMain"] .stDownloadButton > button {
+  border-radius: 10px !important;
+  border: 1px solid var(--dq-border) !important;
+  background: #FFFFFF !important;
+  color: #151518 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  padding: 0.48rem 0.95rem !important;
+  transition: background-color 0.14s ease, border-color 0.14s ease !important;
+}
+
+[data-testid="stMain"] .stButton > button:hover,
+[data-testid="stMain"] .stDownloadButton > button:hover {
+  border-color: #9CA3AF !important;
+  background: #F9FAFB !important;
+}
+
+[data-testid="stMain"] .stButton > button[kind="primary"] {
+  background: var(--dq-accent) !important;
+  color: #FFFFFF !important;
+  border-color: var(--dq-accent) !important;
+}
+
+[data-testid="stMain"] .stButton > button[kind="primary"]:hover {
+  background: var(--dq-accent-hover) !important;
+  border-color: var(--dq-accent-hover) !important;
+}
+
+/* Accessible focus outlines */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2.5px solid #FF513F !important;
+  outline-offset: 2px !important;
+}
+
+/* Main canvas selects & inputs */
+[data-testid="stMain"] [data-baseweb="select"] > div {
+  background-color: #FFFFFF !important;
+  border-color: #CFD2D8 !important;
+  border-radius: 10px !important;
+  color: #151518 !important;
+}
+
+[data-baseweb="popover"] {
+  color: #151518 !important;
+}
+
+/* Tabs & Expanders */
+button[data-baseweb="tab"] {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  color: #55565C !important;
+}
+button[data-baseweb="tab"][aria-selected="true"] {
+  color: var(--dq-accent) !important;
+}
+[data-testid="stMain"] div[data-testid="stExpander"] {
+  background: #FFFFFF !important;
+  border: 1px solid var(--dq-border) !important;
+  border-radius: 14px !important;
+}
+
+/* Vertical spacing rhythm */
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {
+  gap: 1rem;
+}
+
+/* Compact Footer */
+.dq-footer {
+  margin-top: 1.8rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--dq-border);
+  font-size: 12.5px;
+  color: #6B6D74;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

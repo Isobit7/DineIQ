@@ -1,0 +1,79 @@
+/* DineIQ Tables & Search input */
+.st-key-overview_search input {
+  padding-left: 2.35rem !important;
+  background-color: #FFFFFF !important;
+  background-image: var(--dq-ico-search) !important;
+  background-repeat: no-repeat !important;
+  background-position: 0.8rem center !important;
+  background-size: 16px 16px !important;
+  border: 1px solid #C8CBD2 !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  min-height: 40px !important;
+}
+.st-key-overview_search input:focus {
+  border-color: var(--dq-accent) !important;
+}
+
+/* Channel breakdown table */
+.dq-ch-wrap {
+  container-type: inline-size;
+  max-width: 100%;
+}
+.dq-ch-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  margin-top: 0.35rem;
+}
+.dq-ch-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #55565C;
+  padding: 6px 8px 8px 8px;
+  border-bottom: 1px solid #DFE1E5;
+}
+.dq-ch-table th.num,
+.dq-ch-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.dq-ch-table td {
+  padding: 9px 8px;
+  border-bottom: 1px solid #F0F1F4;
+  color: #151518;
+}
+.dq-ch-table tr:last-child td { border-bottom: none; }
+
+@container (max-width: 545px) {
+  .dq-ch-table,
+  .dq-ch-table tbody { display: block; width: 100%; }
+  .dq-ch-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .dq-ch-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 12px 0;
+    gap: 4px;
+    border-bottom: 1px solid #dedfe1;
+  }
+  .dq-ch-table tr td { padding: 2px !important; border: none !important; }
+  .dq-ch-table td:last-child { grid-area: 1 / 2; text-align: right; }
+  .dq-ch-table td.num {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .dq-ch-table td.num::before {
+    content: attr(data-label);
+    color: #54565f;
+    font-weight: 400;
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 64" width="212" height="64" fill="none">
+  <g transform="translate(28 32) rotate(42) translate(-32 -32)" fill="#FF513F">
+    <rect x="28.6" y="36" width="6.8" height="25.5" rx="3.4"/>
+    <path d="M19.0 29 C19.0 36.2 24.4 39.8 32 39.8 C39.6 39.8 45.0 36.2 45.0 29 L45.0 27 L19.0 27 Z"/>
+    <rect x="19.0" y="17.5" width="4.9" height="14.5" rx="2.45"/>
+    <rect x="29.55" y="17.5" width="4.9" height="14.5" rx="2.45"/>
+    <rect x="40.1" y="10.0" width="4.9" height="22.0" rx="2.45"/>
+    <path d="M42.55 2.0 L50.4 12.2 Q50.9 12.9 50.0 12.9 L35.1 12.9 Q34.2 12.9 34.7 12.2 Z"/>
+  </g>
+  <text x="64" y="42.5" font-family="Inter, Manrope, 'Segoe UI', Roboto, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.9" fill="#FFFFFF">DineIQ</text>
+</svg>

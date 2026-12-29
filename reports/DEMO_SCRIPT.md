@@ -1,0 +1,7 @@
+# DineIQ — Two-Minute Walkthrough Script (Production Run `real_f6171c0062ed`)
+
+- **0:00 – 0:20 · Problem & Scope:** Introduce DineIQ analyzing all **1,696 SkyCity Auckland branches** (`77.74M` revenue, `10.12%` portfolio margin, `408` loss-making branches, `538` unprofitable on Uber Eats and DoorDash).
+- **0:20 – 0:45 · Filter the Portfolio (Overview):** Filter by `CBD` or `Full-service` to show revenue-weighted portfolio margin vs fixed branch GPI scores. Search `Lotus House` to highlight ID-based disambiguation across 18 branches sharing the same name.
+- **0:45 – 1:10 · Cluster Discovery (Clusters):** Walk through the two discovered operational archetypes (`Low-Margin & High-Cost`, `n=452` Full-service vs `Delivery-Led Operators`, `n=1,244`). Expand *Technical Methodology* to show the 5-variant redundancy comparison (`no_geo_growth`, silhouette `0.322`, ARI `1.000`) and honest moderate-separation disclosure.
+- **1:10 – 1:40 · Explain a Score & Policy Finding (Scorecard):** Open `26053` (Lotus Corner) and then a profitable CBD branch like `25028` (Urban Burgers Kitchen) to explain how the approved regional `GrowthFactor = 0.99` `HOLD` rule affects all 410 CBD branches. Adjust one lever inside the isolated *What-If Simulator* tab.
+- **1:40 – 2:00 · Compare & Export (Compare & Overview):** Compare two cross-cluster branches, click **⇄ Swap**, inspect `A − B` deltas in percentage points, and export the filtered CSV shortlist.

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+conda-meta/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Raw / private data and generated runs (per AGENTS.md rule 2)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+artifacts/runs/*
+!artifacts/runs/.gitkeep
+artifacts/current_run.json
+artifacts/staging/
+
+# Private design reference (contains embedded branch records)
+design_reference/
+redesign fe.zip
+
+# Private exports
+exports/
+*.tmp
+*.bak
+
+# OS / IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime logs
+logs/*.log

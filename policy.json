@@ -1,0 +1,16 @@
+{
+  "version":"1.0-proposed",
+  "seed":42,
+  "weights":{"growth":0.30,"cost":0.25,"quality":0.20,"balance":0.15,"logistics":0.10},
+  "expand_min":80,
+  "hold_below":35,
+  "exposure_min":0.60,
+  "margin_floor":0.10,
+  "min_cohort":10,
+  "min_cluster":3,
+  "max_k":8,
+  "pca_variance":0.90,
+  "money_abs":0.02,
+  "money_rel":0.005,
+  "share_abs":0.005
+}

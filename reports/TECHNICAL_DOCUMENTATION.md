@@ -1,0 +1,7 @@
+# DineIQ — Technical Architecture Documentation
+
+- **Active Verified Run:** `real_f6171c0062ed` (`REAL`, `1,696` branches, feature variant `no_geo_growth`, seed `42`).
+- **Ingestion & Validation (`src/ingest.py`, `src/validate.py`):** Preserves `RestaurantID` as text, resolves column aliases from `config/column_mapping.json`, preserves `source_InStoreShare`, recomputes canonical shares from validated counts, checks financial tolerances (`money_abs=0.02`, `money_rel=0.005`, `share_abs=0.005`), and runs deterministic relationship auditing.
+- **ML Pipeline (`src/preprocessing.py`, `src/models.py`, `src/evaluation.py`):** Supports five standardized feature variants (`baseline_full`, `numeric_only`, `reduced_redundancy`, `no_geo_growth`, `pure_operational`), full-SVD PCA (`>=90%` variance), K-Means (`n_init=20`), Ward hierarchical clustering, 10× 80% ARI stability refits (incl. preprocessing), and optional DBSCAN check.
+- **Scoring & Strategy (`src/scoring.py`, `src/strategy.py`):** Frozen cohort rank GPI (`policy.json`), ±5pp / no-logistics sensitivity, approved priority rules, plus diagnostic `policy_review.json` quantifying regional `HOLD` sensitivity.
+- **Atomic Artifact Storage (`src/build.py`, `src/data_loader.py`):** SHA-256 checksum verification prior to atomic `current_run.json` pointer swap; read-only Streamlit dashboard never retrains on UI clicks and never unpickles executables.

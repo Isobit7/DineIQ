@@ -1,0 +1,10 @@
+# DineIQ — Development, Testing, Linting & Notebook Dependencies
+# Install after runtime requirements:
+#   python -m pip install -r requirements-dev.txt
+
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29
