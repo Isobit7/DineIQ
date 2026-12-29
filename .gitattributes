@@ -1,0 +1,2 @@
+# Preserve exact bytes of checksum-verified artifacts across Windows and Linux checkouts
+demo_artifacts/** binary
