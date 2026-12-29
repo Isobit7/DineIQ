@@ -1,0 +1,12 @@
+scenario,spearman_rho,mean_abs_gpi_shift,max_abs_gpi_shift,action_changes,action_change_pct,crossed_expand_threshold,crossed_hold_threshold,w_growth,w_cost,w_quality,w_balance,w_logistics
+Growth & Demand +5pp,0.9955,0.83,2.08,0,0.0,0,0,0.35,0.2321,0.1857,0.1393,0.0929
+Growth & Demand -5pp,0.9955,0.83,2.08,0,0.0,0,0,0.25,0.2679,0.2143,0.1607,0.1071
+Cost Resilience +5pp,0.9955,0.861,2.222,0,0.0,0,0,0.28,0.3,0.1867,0.14,0.0933
+Cost Resilience -5pp,0.9943,0.861,2.222,0,0.0,0,0,0.32,0.2,0.2133,0.16,0.1067
+Revenue Quality +5pp,0.9872,1.311,3.543,0,0.0,0,0,0.2812,0.2344,0.25,0.1406,0.0938
+Revenue Quality -5pp,0.9924,1.311,3.543,0,0.0,0,0,0.3187,0.2656,0.15,0.1594,0.1063
+Channel Balance +5pp,0.992,1.951,4.68,0,0.0,0,0,0.2824,0.2353,0.1882,0.2,0.0941
+Channel Balance -5pp,0.9911,1.951,4.68,0,0.0,0,0,0.3176,0.2647,0.2118,0.1,0.1059
+Logistics Scalability +5pp,0.9947,0.691,2.735,0,0.0,0,0,0.2833,0.2361,0.1889,0.1417,0.15
+Logistics Scalability -5pp,0.9948,0.691,2.735,0,0.0,0,0,0.3167,0.2639,0.2111,0.1583,0.05
+No-Logistics Variant (0% logistics),0.9858,1.381,5.471,0,0.0,0,0,0.3333,0.2778,0.2222,0.1667,0.0

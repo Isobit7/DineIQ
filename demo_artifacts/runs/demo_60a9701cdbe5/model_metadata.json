@@ -1,0 +1,328 @@
+{
+  "selected_model": {
+    "algorithm": "kmeans",
+    "k": 5,
+    "n_pcs_retained": 4,
+    "total_pcs_available": 30,
+    "variance_retained": 0.91179,
+    "pc1_variance": 0.618026,
+    "pc2_variance": 0.235378,
+    "silhouette": 0.618772,
+    "calinski_harabasz": 147.27952,
+    "davies_bouldin": 0.528234,
+    "median_ari": 1.0,
+    "min_ari": 1.0,
+    "cluster_names": {
+      "0": "Dine-In-Led & Premium-Ticket",
+      "1": "High-Growth & High-Volume",
+      "2": "Dine-In-Led Operators",
+      "3": "Platform-Heavy & Delivery-Led",
+      "4": "High-Cost & Wide-Radius"
+    },
+    "feature_variant": "baseline_full",
+    "include_categoricals": true,
+    "ari_vs_subregion": 0.1424,
+    "ari_vs_cuisine": 0.1641,
+    "ari_vs_segment": 0.3652,
+    "selection_rationale": "Selected KMEANS with k=5 (silhouette=0.6188, max available=0.6215, median ARI stability=1.000, min cluster size=10). Tie-breaking applied per policy: within 0.02 of peak silhouette -> highest median ARI -> smaller k -> K-Means.",
+    "quality_flags": [],
+    "clustering_variants": [
+      {
+        "variant": "baseline_full",
+        "input_dims": 30,
+        "numeric_count": 12,
+        "categorical_blocks": "CuisineType, Segment, Subregion",
+        "n_pcs_retained": 4,
+        "variance_retained": 0.9118,
+        "pc1_variance": 0.618,
+        "pc2_variance": 0.2354,
+        "best_k_kmeans": 7,
+        "silhouette": 0.6215,
+        "calinski_harabasz": 169.23,
+        "davies_bouldin": 0.5351,
+        "ari_vs_primary": 0.901,
+        "ari_vs_subregion": 0.1171,
+        "ari_vs_cuisine": 0.1591,
+        "ari_vs_segment": 0.3613
+      },
+      {
+        "variant": "numeric_only",
+        "input_dims": 12,
+        "numeric_count": 12,
+        "categorical_blocks": "None",
+        "n_pcs_retained": 3,
+        "variance_retained": 0.9067,
+        "pc1_variance": 0.6352,
+        "pc2_variance": 0.2402,
+        "best_k_kmeans": 5,
+        "silhouette": 0.6563,
+        "calinski_harabasz": 191.85,
+        "davies_bouldin": 0.4546,
+        "ari_vs_primary": 1.0,
+        "ari_vs_subregion": 0.1424,
+        "ari_vs_cuisine": 0.1641,
+        "ari_vs_segment": 0.3652
+      },
+      {
+        "variant": "reduced_redundancy",
+        "input_dims": 28,
+        "numeric_count": 10,
+        "categorical_blocks": "CuisineType, Segment, Subregion",
+        "n_pcs_retained": 4,
+        "variance_retained": 0.9165,
+        "pc1_variance": 0.594,
+        "pc2_variance": 0.2566,
+        "best_k_kmeans": 5,
+        "silhouette": 0.6043,
+        "calinski_harabasz": 141.78,
+        "davies_bouldin": 0.536,
+        "ari_vs_primary": 1.0,
+        "ari_vs_subregion": 0.1424,
+        "ari_vs_cuisine": 0.1641,
+        "ari_vs_segment": 0.3652
+      },
+      {
+        "variant": "no_geo_growth",
+        "input_dims": 22,
+        "numeric_count": 9,
+        "categorical_blocks": "CuisineType, Segment",
+        "n_pcs_retained": 3,
+        "variance_retained": 0.9129,
+        "pc1_variance": 0.6446,
+        "pc2_variance": 0.2328,
+        "best_k_kmeans": 5,
+        "silhouette": 0.6499,
+        "calinski_harabasz": 213.36,
+        "davies_bouldin": 0.447,
+        "ari_vs_primary": 1.0,
+        "ari_vs_subregion": 0.1424,
+        "ari_vs_cuisine": 0.1641,
+        "ari_vs_segment": 0.3652
+      },
+      {
+        "variant": "pure_operational",
+        "input_dims": 9,
+        "numeric_count": 9,
+        "categorical_blocks": "None",
+        "n_pcs_retained": 3,
+        "variance_retained": 0.9312,
+        "pc1_variance": 0.6601,
+        "pc2_variance": 0.2351,
+        "best_k_kmeans": 5,
+        "silhouette": 0.647,
+        "calinski_harabasz": 210.49,
+        "davies_bouldin": 0.4509,
+        "ari_vs_primary": 1.0,
+        "ari_vs_subregion": 0.1424,
+        "ari_vs_cuisine": 0.1641,
+        "ari_vs_segment": 0.3652
+      }
+    ]
+  },
+  "clustering_available": true,
+  "unavailable_reason": null,
+  "preprocessing": {
+    "numeric_features_kept": [
+      "orders",
+      "growth_rate",
+      "AOV",
+      "in_store_frac",
+      "ue_frac",
+      "dd_frac",
+      "COGSRate",
+      "OPEXRate",
+      "CommissionRate",
+      "DeliveryRadiusKM",
+      "DeliveryCostOrder",
+      "margin"
+    ],
+    "numeric_features_dropped_constant": [],
+    "log1p_features": [
+      "orders",
+      "AOV"
+    ],
+    "scaler_mean": [
+      6.967961,
+      0.04974833,
+      3.78880638,
+      0.44426102,
+      0.23860305,
+      0.16849715,
+      0.330765,
+      0.34859333,
+      0.25517167,
+      8.41033333,
+      4.81483333,
+      0.19489195
+    ],
+    "scaler_scale": [
+      0.48722315,
+      0.05184436,
+      0.39144382,
+      0.23063346,
+      0.12719947,
+      0.09245791,
+      0.04842514,
+      0.04828724,
+      0.03563111,
+      4.25421319,
+      2.09350861,
+      0.15076197
+    ],
+    "categorical_features_used": [
+      "CuisineType",
+      "Segment",
+      "Subregion"
+    ],
+    "ohe_categories": {
+      "CuisineType": [
+        "Asian Fusion",
+        "Bakery",
+        "Burger",
+        "Cafe",
+        "Contemporary NZ",
+        "Grill",
+        "Pizza",
+        "Seafood"
+      ],
+      "Segment": [
+        "Cafe",
+        "Casual Dining",
+        "Fast Casual",
+        "Fine Dining",
+        "QSR"
+      ],
+      "Subregion": [
+        "Demo Central",
+        "Demo North",
+        "Demo South",
+        "Demo Waterfront",
+        "Demo West"
+      ]
+    },
+    "block_scales": [
+      2.82842712,
+      2.23606798,
+      2.23606798
+    ],
+    "output_feature_names": [
+      "num:orders",
+      "num:growth_rate",
+      "num:AOV",
+      "num:in_store_frac",
+      "num:ue_frac",
+      "num:dd_frac",
+      "num:COGSRate",
+      "num:OPEXRate",
+      "num:CommissionRate",
+      "num:DeliveryRadiusKM",
+      "num:DeliveryCostOrder",
+      "num:margin",
+      "CuisineType=Asian Fusion",
+      "CuisineType=Bakery",
+      "CuisineType=Burger",
+      "CuisineType=Cafe",
+      "CuisineType=Contemporary NZ",
+      "CuisineType=Grill",
+      "CuisineType=Pizza",
+      "CuisineType=Seafood",
+      "Segment=Cafe",
+      "Segment=Casual Dining",
+      "Segment=Fast Casual",
+      "Segment=Fine Dining",
+      "Segment=QSR",
+      "Subregion=Demo Central",
+      "Subregion=Demo North",
+      "Subregion=Demo South",
+      "Subregion=Demo Waterfront",
+      "Subregion=Demo West"
+    ],
+    "include_categoricals": true,
+    "feature_skewness": {
+      "orders": 0.495214,
+      "growth_rate": -0.000343,
+      "AOV": 1.00876,
+      "in_store_frac": 1.112104,
+      "ue_frac": -0.099435,
+      "dd_frac": -0.06729,
+      "COGSRate": 0.454789,
+      "OPEXRate": 0.804745,
+      "CommissionRate": -0.130768,
+      "DeliveryRadiusKM": 0.462934,
+      "DeliveryCostOrder": -0.109276,
+      "margin": -0.399763
+    }
+  },
+  "numeric_only_comparison": {
+    "available": true,
+    "n_pcs_retained": 3,
+    "k": 5,
+    "algorithm": "kmeans",
+    "silhouette_numeric_only": 0.6563,
+    "ari_vs_full_model": 1.0,
+    "note": "High ARI (>0.7) means numeric performance drives clusters; low ARI (<0.4) warns that categorical attributes heavily shape boundaries."
+  },
+  "redundancy_pairs": [
+    {
+      "feature_a": "ue_frac",
+      "feature_b": "dd_frac",
+      "pearson_r": 0.9449
+    },
+    {
+      "feature_a": "COGSRate",
+      "feature_b": "margin",
+      "pearson_r": -0.9315
+    },
+    {
+      "feature_a": "in_store_frac",
+      "feature_b": "dd_frac",
+      "pearson_r": -0.8785
+    },
+    {
+      "feature_a": "AOV",
+      "feature_b": "dd_frac",
+      "pearson_r": -0.8754
+    },
+    {
+      "feature_a": "in_store_frac",
+      "feature_b": "ue_frac",
+      "pearson_r": -0.8736
+    },
+    {
+      "feature_a": "DeliveryCostOrder",
+      "feature_b": "margin",
+      "pearson_r": -0.8701
+    },
+    {
+      "feature_a": "AOV",
+      "feature_b": "ue_frac",
+      "pearson_r": -0.8696
+    },
+    {
+      "feature_a": "COGSRate",
+      "feature_b": "OPEXRate",
+      "pearson_r": 0.866
+    },
+    {
+      "feature_a": "CommissionRate",
+      "feature_b": "margin",
+      "pearson_r": -0.8613
+    },
+    {
+      "feature_a": "AOV",
+      "feature_b": "in_store_frac",
+      "pearson_r": 0.8562
+    },
+    {
+      "feature_a": "DeliveryRadiusKM",
+      "feature_b": "DeliveryCostOrder",
+      "pearson_r": 0.8524
+    },
+    {
+      "feature_a": "OPEXRate",
+      "feature_b": "margin",
+      "pearson_r": -0.8506
+    }
+  ],
+  "warnings": []
+}

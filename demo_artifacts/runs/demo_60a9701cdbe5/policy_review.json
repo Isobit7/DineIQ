@@ -1,0 +1,149 @@
+{
+  "available": true,
+  "approved_rule_summary": "HOLD if margin <= 0 OR growth_rate < 0 OR GPI < 35",
+  "alternative_rule_summary": "HOLD if margin <= 0 OR GPI < 35 OR (growth_rate < 0 AND margin < 10%)",
+  "note": "Approved policy.json rule remains active for production action_code outputs. The alternative rule is calculated strictly as a diagnostic comparison.",
+  "approved_action_counts": {
+    "OPTIMIZE": 26,
+    "REBALANCE": 13,
+    "REVIEW_EXPANSION": 11,
+    "HOLD": 10
+  },
+  "alternative_action_counts": {
+    "OPTIMIZE": 26,
+    "REBALANCE": 13,
+    "REVIEW_EXPANSION": 11,
+    "HOLD": 10
+  },
+  "branches_changing_action": 0,
+  "branches_changing_pct": 0.0,
+  "by_subregion": [
+    {
+      "Subregion": "Demo Central",
+      "count": 17,
+      "growth_factor_min": 1.0055,
+      "growth_factor_max": 1.15,
+      "all_negative_growth": false,
+      "loss_making_count": 0,
+      "profitable_count": 17,
+      "profitable_above_floor_count": 11,
+      "median_margin": 0.280201,
+      "approved_hold": 0,
+      "alt_hold": 0,
+      "approved_optimize": 8,
+      "alt_optimize": 8,
+      "approved_rebalance": 6,
+      "alt_rebalance": 6,
+      "approved_expand": 3,
+      "alt_expand": 3
+    },
+    {
+      "Subregion": "Demo North",
+      "count": 10,
+      "growth_factor_min": 1.0042,
+      "growth_factor_max": 1.1213,
+      "all_negative_growth": false,
+      "loss_making_count": 0,
+      "profitable_count": 10,
+      "profitable_above_floor_count": 10,
+      "median_margin": 0.333719,
+      "approved_hold": 0,
+      "alt_hold": 0,
+      "approved_optimize": 7,
+      "alt_optimize": 7,
+      "approved_rebalance": 0,
+      "alt_rebalance": 0,
+      "approved_expand": 3,
+      "alt_expand": 3
+    },
+    {
+      "Subregion": "Demo South",
+      "count": 9,
+      "growth_factor_min": 0.9715,
+      "growth_factor_max": 1.0676,
+      "all_negative_growth": false,
+      "loss_making_count": 2,
+      "profitable_count": 7,
+      "profitable_above_floor_count": 3,
+      "median_margin": 0.065301,
+      "approved_hold": 3,
+      "alt_hold": 3,
+      "approved_optimize": 3,
+      "alt_optimize": 3,
+      "approved_rebalance": 3,
+      "alt_rebalance": 3,
+      "approved_expand": 0,
+      "alt_expand": 0
+    },
+    {
+      "Subregion": "Demo Waterfront",
+      "count": 10,
+      "growth_factor_min": 1.0101,
+      "growth_factor_max": 1.1644,
+      "all_negative_growth": false,
+      "loss_making_count": 0,
+      "profitable_count": 10,
+      "profitable_above_floor_count": 10,
+      "median_margin": 0.34443,
+      "approved_hold": 0,
+      "alt_hold": 0,
+      "approved_optimize": 5,
+      "alt_optimize": 5,
+      "approved_rebalance": 0,
+      "alt_rebalance": 0,
+      "approved_expand": 5,
+      "alt_expand": 5
+    },
+    {
+      "Subregion": "Demo West",
+      "count": 14,
+      "growth_factor_min": 0.9142,
+      "growth_factor_max": 1.0958,
+      "all_negative_growth": false,
+      "loss_making_count": 4,
+      "profitable_count": 10,
+      "profitable_above_floor_count": 3,
+      "median_margin": 0.053807,
+      "approved_hold": 7,
+      "alt_hold": 7,
+      "approved_optimize": 3,
+      "alt_optimize": 3,
+      "approved_rebalance": 4,
+      "alt_rebalance": 4,
+      "approved_expand": 0,
+      "alt_expand": 0
+    }
+  ],
+  "regional_growth_neutralized_gpi": {
+    "spearman_rho": 0.974,
+    "mean_abs_gpi_shift": 3.915,
+    "max_abs_gpi_shift": 8.008,
+    "by_subregion": {
+      "Demo Central": {
+        "baseline_mean_gpi": 58.63,
+        "neutralized_mean_gpi": 57.72,
+        "shift": -0.91
+      },
+      "Demo North": {
+        "baseline_mean_gpi": 63.24,
+        "neutralized_mean_gpi": 62.23,
+        "shift": -1.0
+      },
+      "Demo South": {
+        "baseline_mean_gpi": 39.68,
+        "neutralized_mean_gpi": 42.46,
+        "shift": 2.78
+      },
+      "Demo Waterfront": {
+        "baseline_mean_gpi": 72.73,
+        "neutralized_mean_gpi": 70.16,
+        "shift": -2.57
+      },
+      "Demo West": {
+        "baseline_mean_gpi": 40.25,
+        "neutralized_mean_gpi": 42.12,
+        "shift": 1.87
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "available": true,
+  "selected_eps": 0.8577,
+  "min_samples": 3,
+  "clusters_found": 5,
+  "noise_count": 12,
+  "trials": [
+    {
+      "eps": 0.7117,
+      "min_samples": 3,
+      "clusters_found": 5,
+      "noise_count": 23,
+      "noise_share": 0.3833,
+      "silhouette_non_noise": 0.6138
+    },
+    {
+      "eps": 0.8209,
+      "min_samples": 3,
+      "clusters_found": 5,
+      "noise_count": 17,
+      "noise_share": 0.2833,
+      "silhouette_non_noise": 0.5831
+    },
+    {
+      "eps": 0.8577,
+      "min_samples": 3,
+      "clusters_found": 5,
+      "noise_count": 12,
+      "noise_share": 0.2,
+      "silhouette_non_noise": 0.6823
+    },
+    {
+      "eps": 0.9663,
+      "min_samples": 3,
+      "clusters_found": 7,
+      "noise_count": 4,
+      "noise_share": 0.0667,
+      "silhouette_non_noise": 0.647
+    },
+    {
+      "eps": 1.0464,
+      "min_samples": 3,
+      "clusters_found": 7,
+      "noise_count": 4,
+      "noise_share": 0.0667,
+      "silhouette_non_noise": 0.647
+    }
+  ]
+}
